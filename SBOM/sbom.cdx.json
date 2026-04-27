@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/hughsie/libxmlb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libxmlb",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libxmlb"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.3.21-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6f1c055b1c463870f9b5b4e6db83918cfb4cb364429ed48414d339d3acba663f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5cf5e6d6d79c8c2017399f7a6b9bdc9a8df300669801703ae919ba9d6c002e2a"
+        }
+      ],
+      "purl": "pkg:rpm/libxmlb@0.3.21-1",
+      "type": "library",
+      "version": "0.3.21-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "642343c9b3eca5c234ef83d3d5f6307c78d024f2545f3cc2fa252c9e14e4efd1"
+        }
+      ],
+      "name": "libxmlb-0.3.21.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/hughsie/libxmlb/releases/download/0.3.21/libxmlb-0.3.21.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libxmlb-0.3.21.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/hughsie/libxmlb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libxmlb",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libxmlb"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.3.21-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6f1c055b1c463870f9b5b4e6db83918cfb4cb364429ed48414d339d3acba663f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5cf5e6d6d79c8c2017399f7a6b9bdc9a8df300669801703ae919ba9d6c002e2a"
+        }
+      ],
+      "purl": "pkg:rpm/libxmlb@0.3.21-1",
+      "type": "library",
+      "version": "0.3.21-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

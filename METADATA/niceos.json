@@ -1,0 +1,108 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:hughsie:libxmlb:*:*:*:*:*:*:*:*",
+      "reason": "github hughsie/libxmlb"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libxmlb:libxmlb:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "glib-devel",
+      "gobject-introspection",
+      "gtk-doc",
+      "meson",
+      "ninja-build"
+    ],
+    "Requires": [
+      "libxmlb = 0.3.21-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libxmlb@0.3.21-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5cf5e6d6d79c8c2017399f7a6b9bdc9a8df300669801703ae919ba9d6c002e2a",
+  "metadata_format": 2,
+  "package_dir": "libxmlb",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libxmlb.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libxmlb-0.3.21.tar.xz",
+        "gost12": "845a5d614c440628fcd6a0f69fd298e319aae81fb5420d35d74b28942111f448",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libxmlb-0.3.21.tar.xz",
+        "remote_url": "https://github.com/hughsie/libxmlb/releases/download/0.3.21/libxmlb-0.3.21.tar.xz",
+        "sha256": "642343c9b3eca5c234ef83d3d5f6307c78d024f2545f3cc2fa252c9e14e4efd1",
+        "size": 104488,
+        "token": "https://github.com/hughsie/libxmlb/releases/download/0.3.21/libxmlb-0.3.21.tar.xz",
+        "wanted": "libxmlb-0.3.21.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.3.21-1",
+    "gost12": "83d1dc594773a92b3930e5392075de7c365935a4c8f2c131cc7b957dbfdd156b",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "libxmlb",
+    "preprocessed_sha256": "19a6250e23090441f3b6628fe1538f772841ea14119d214ec6660f744293a949",
+    "release": "1",
+    "sha256": "6f1c055b1c463870f9b5b4e6db83918cfb4cb364429ed48414d339d3acba663f",
+    "summary": "A library for working with binary XML files",
+    "url": "https://github.com/hughsie/libxmlb",
+    "version": "0.3.21"
+  },
+  "upstream_hints": {
+    "github": [
+      "hughsie/libxmlb"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libxmlb",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.3.21-1",
+        "old": "0.3.21-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libxmlb",
+        "old": "libxmlb"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.3.21",
+        "old": "0.3.21"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libxmlb-0.3.21.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "6f1c055b1c463870f9b5b4e6db83918cfb4cb364429ed48414d339d3acba663f",
+      "exists_in_core": true,
+      "new_sha256": "6f1c055b1c463870f9b5b4e6db83918cfb4cb364429ed48414d339d3acba663f",
+      "old_lock_sha256": "6f1c055b1c463870f9b5b4e6db83918cfb4cb364429ed48414d339d3acba663f"
+    },
+    "spec_file": "libxmlb.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libxmlb",
+  "run_id": "20260427T175349Z"
+}
