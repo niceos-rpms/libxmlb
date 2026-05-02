@@ -1,5 +1,5 @@
 Name:           libxmlb
-Version:        0.3.21
+Version:        0.3.26
 Release:        1%{?dist}
 Summary:        A library for working with binary XML files
 Summary(ru):    Библиотека для работы с двоичными XML-файлами
@@ -75,5 +75,14 @@ applications against libxmlb.
 %{_datadir}/gir-1.0/Xmlb-2.0.gir
 
 %changelog
+* Sat May 02 2026 NiceOS Team <support@niceos.ru> - 0.3.26-1
+- EN: - Update libxmlb from 0.3.21 to 0.3.26.
+- Pull in upstream fixes for an OOB read in token index lookup and a stack overflow in export recursion.
+- Note upstream behavior change: parse CDATA as text.
+- RU: - Обновить libxmlb с 0.3.21 до 0.3.26.
+- Подтянуть upstream-исправления для OOB read в token index lookup и stack overflow в рекурсивном export.
+- Учесть upstream-изменение поведения: разбор CDATA как текста.
+
+
 * Fri Jan 09 2026 NiceOS Team <niceos@ncsgp.ru> - 0.3.21-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
