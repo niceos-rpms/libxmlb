@@ -27,11 +27,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "6f1c055b1c463870f9b5b4e6db83918cfb4cb364429ed48414d339d3acba663f"
+          "value": "2e34732230ab6e43052b7778c99763d515ec2fdbac806dd26330965c18d078e9"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "5cf5e6d6d79c8c2017399f7a6b9bdc9a8df300669801703ae919ba9d6c002e2a"
+          "value": "900c5b73675c7db0016f543e8de5a3305374b964c989a646425a5d57537cc27f"
         }
       ],
       "purl": "pkg:rpm/libxmlb@0.3.21-1",
@@ -94,11 +94,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "6f1c055b1c463870f9b5b4e6db83918cfb4cb364429ed48414d339d3acba663f"
+          "value": "2e34732230ab6e43052b7778c99763d515ec2fdbac806dd26330965c18d078e9"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "5cf5e6d6d79c8c2017399f7a6b9bdc9a8df300669801703ae919ba9d6c002e2a"
+          "value": "900c5b73675c7db0016f543e8de5a3305374b964c989a646425a5d57537cc27f"
         }
       ],
       "purl": "pkg:rpm/libxmlb@0.3.21-1",

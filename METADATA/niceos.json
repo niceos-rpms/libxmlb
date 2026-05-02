@@ -39,13 +39,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
+    "has_changes": true,
     "sources_added": 0,
     "sources_changed_same_name": 0,
     "sources_removed": 0,
-    "spec_changed": false
+    "spec_changed": true
   },
-  "lock_sha256": "5cf5e6d6d79c8c2017399f7a6b9bdc9a8df300669801703ae919ba9d6c002e2a",
+  "lock_sha256": "900c5b73675c7db0016f543e8de5a3305374b964c989a646425a5d57537cc27f",
   "metadata_format": 2,
   "package_dir": "libxmlb",
   "package_dir_policy": "spec-basename",
@@ -86,12 +86,12 @@
   "spec": {
     "epoch": null,
     "evr": "0.3.21-1",
-    "gost12": "83d1dc594773a92b3930e5392075de7c365935a4c8f2c131cc7b957dbfdd156b",
+    "gost12": "5e68b43028f51a46b22c103286a4d88e1d3df7c14ce2254c0ea74bbae3acef5f",
     "license": "LGPL-2.1-or-later",
     "name_tag": "libxmlb",
-    "preprocessed_sha256": "19a6250e23090441f3b6628fe1538f772841ea14119d214ec6660f744293a949",
+    "preprocessed_sha256": "a59802df0b20636658cfc1e70c206d5e10d7d67fa208fc2826fe190473bde2eb",
     "release": "1",
-    "sha256": "6f1c055b1c463870f9b5b4e6db83918cfb4cb364429ed48414d339d3acba663f",
+    "sha256": "2e34732230ab6e43052b7778c99763d515ec2fdbac806dd26330965c18d078e9",
     "summary": "A library for working with binary XML files",
     "url": "https://github.com/hughsie/libxmlb",
     "version": "0.3.21"
