@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "libxmlb-0.3.21.tar.xz",
-      "gost12": "845a5d614c440628fcd6a0f69fd298e319aae81fb5420d35d74b28942111f448",
+      "dst_name": "libxmlb-0.3.26.tar.xz",
+      "gost12": "5249106c81f5fc6c56b9d9f07c69be9467b85138fec402a9f935a76100528fbd",
       "index": 0,
       "kind": "Source",
-      "pool_path": "libxmlb-0.3.21.tar.xz",
-      "remote_url": "https://github.com/hughsie/libxmlb/releases/download/0.3.21/libxmlb-0.3.21.tar.xz",
-      "sha256": "642343c9b3eca5c234ef83d3d5f6307c78d024f2545f3cc2fa252c9e14e4efd1",
-      "size": 104488,
-      "token": "https://github.com/hughsie/libxmlb/releases/download/0.3.21/libxmlb-0.3.21.tar.xz",
-      "wanted": "libxmlb-0.3.21.tar.xz"
+      "pool_path": "libxmlb-0.3.26.tar.xz",
+      "remote_url": "https://github.com/hughsie/libxmlb/releases/download/0.3.26/libxmlb-0.3.26.tar.xz",
+      "sha256": "a18bc447fff0dd0d76a2e6cd4a603b4712047c027f9bbbdc31ebc25f0e2c1ed9",
+      "size": 106044,
+      "token": "https://github.com/hughsie/libxmlb/releases/download/0.3.26/libxmlb-0.3.26.tar.xz",
+      "wanted": "libxmlb-0.3.26.tar.xz"
     }
   ],
   "lock_format": 2,
@@ -23,10 +23,10 @@
     "dir": "libxmlb",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "0.3.21-1",
+    "evr": "0.3.26-1",
     "name": "libxmlb",
     "release": "1",
-    "version": "0.3.21"
+    "version": "0.3.26"
   },
   "rpmspec_context": {
     "defines": [],
@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "libxmlb.spec",
-    "gost12": "5e68b43028f51a46b22c103286a4d88e1d3df7c14ce2254c0ea74bbae3acef5f",
-    "preprocessed_sha256": "a59802df0b20636658cfc1e70c206d5e10d7d67fa208fc2826fe190473bde2eb",
-    "sha256": "2e34732230ab6e43052b7778c99763d515ec2fdbac806dd26330965c18d078e9"
+    "gost12": "d3b3592d41437b92196a37b3c438c9b0a2a015d057fab6ffa18cd3355ea913a4",
+    "preprocessed_sha256": "523803ee99da1e8b442265a88c1f14df259dffd005e4c3c267ea2c5dccab069c",
+    "sha256": "9d716e1442bb3ca19cbc9d8747a3b73a5ecb5b6fc993b02045b9ff21a2809993"
   }
 }

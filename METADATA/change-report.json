@@ -1,6 +1,8 @@
 {
   "actions": [
-    "source_added:libxmlb-0.3.21.tar.xz",
+    "source_added:libxmlb-0.3.26.tar.xz",
+    "sources_sha256_written",
+    "sources_gost_written",
     "lock_written",
     "metadata_written"
   ],
@@ -13,8 +15,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "0.3.21-1",
+        "changed": true,
+        "new": "0.3.26-1",
         "old": "0.3.21-1"
       },
       "name": {
@@ -28,29 +30,31 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "0.3.21",
+        "changed": true,
+        "new": "0.3.26",
         "old": "0.3.21"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "libxmlb-0.3.26.tar.xz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "libxmlb-0.3.21.tar.xz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
       "changed_vs_lock": true,
-      "dst_sha256": "2e34732230ab6e43052b7778c99763d515ec2fdbac806dd26330965c18d078e9",
+      "dst_sha256": "9d716e1442bb3ca19cbc9d8747a3b73a5ecb5b6fc993b02045b9ff21a2809993",
       "exists_in_core": true,
-      "new_sha256": "2e34732230ab6e43052b7778c99763d515ec2fdbac806dd26330965c18d078e9",
-      "old_lock_sha256": "6f1c055b1c463870f9b5b4e6db83918cfb4cb364429ed48414d339d3acba663f"
+      "new_sha256": "9d716e1442bb3ca19cbc9d8747a3b73a5ecb5b6fc993b02045b9ff21a2809993",
+      "old_lock_sha256": "2e34732230ab6e43052b7778c99763d515ec2fdbac806dd26330965c18d078e9"
     },
     "spec_file": "libxmlb.spec",
     "status": "existing"
@@ -63,5 +67,5 @@
   },
   "mode": "update",
   "package": "libxmlb",
-  "run_id": "20260502T141212Z"
+  "run_id": "20260502T141230Z"
 }
