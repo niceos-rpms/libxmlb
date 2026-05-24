@@ -1,5 +1,5 @@
 Name:           libxmlb
-Version:        0.3.26
+Version:        0.3.27
 Release:        1%{?dist}
 Summary:        A library for working with binary XML files
 Summary(ru):    Библиотека для работы с двоичными XML-файлами
@@ -75,6 +75,13 @@ applications against libxmlb.
 %{_datadir}/gir-1.0/Xmlb-2.0.gir
 
 %changelog
+* Sun May 24 2026 NiceOS Team <support@niceos.ru> - 0.3.27-1
+- EN: Update libxmlb to 0.3.27.
+Upstream fixes several parser robustness issues (NULL dereference, potential use-after-free, infinite loop, recursion and predicate limits) and raises the minimum required GLib version to 2.68.
+- RU: Обновить libxmlb до 0.3.27.
+В upstream исправлены проблемы устойчивости парсера (NULL dereference, потенциальный use-after-free, бесконечный цикл, лимиты рекурсии и предикатов) и повышено минимальное требование к GLib до 2.68.
+
+
 * Sat May 02 2026 NiceOS Team <support@niceos.ru> - 0.3.26-1
 - EN: - Update libxmlb from 0.3.21 to 0.3.26.
 - Pull in upstream fixes for an OOB read in token index lookup and a stack overflow in export recursion.
