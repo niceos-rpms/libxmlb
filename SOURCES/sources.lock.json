@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "libxmlb-0.3.26.tar.xz",
-      "gost12": "5249106c81f5fc6c56b9d9f07c69be9467b85138fec402a9f935a76100528fbd",
+      "dst_name": "libxmlb-0.3.27.tar.xz",
+      "gost12": "d0bd558fd5347ddb89a48120d6cb5ebd105dbc4699215314324c20a2805a6f09",
       "index": 0,
       "kind": "Source",
-      "pool_path": "libxmlb-0.3.26.tar.xz",
-      "remote_url": "https://github.com/hughsie/libxmlb/releases/download/0.3.26/libxmlb-0.3.26.tar.xz",
-      "sha256": "a18bc447fff0dd0d76a2e6cd4a603b4712047c027f9bbbdc31ebc25f0e2c1ed9",
-      "size": 106044,
-      "token": "https://github.com/hughsie/libxmlb/releases/download/0.3.26/libxmlb-0.3.26.tar.xz",
-      "wanted": "libxmlb-0.3.26.tar.xz"
+      "pool_path": "libxmlb-0.3.27.tar.xz",
+      "remote_url": "https://github.com/hughsie/libxmlb/releases/download/0.3.27/libxmlb-0.3.27.tar.xz",
+      "sha256": "63fa0275f7454d77c10e0af37f79dfdb071821caf429a57dbd9598ea3a9defd6",
+      "size": 107024,
+      "token": "https://github.com/hughsie/libxmlb/releases/download/0.3.27/libxmlb-0.3.27.tar.xz",
+      "wanted": "libxmlb-0.3.27.tar.xz"
     }
   ],
   "lock_format": 2,
@@ -23,10 +23,10 @@
     "dir": "libxmlb",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "0.3.26-1",
+    "evr": "0.3.27-1",
     "name": "libxmlb",
     "release": "1",
-    "version": "0.3.26"
+    "version": "0.3.27"
   },
   "rpmspec_context": {
     "defines": [],
@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "libxmlb.spec",
-    "gost12": "d3b3592d41437b92196a37b3c438c9b0a2a015d057fab6ffa18cd3355ea913a4",
-    "preprocessed_sha256": "523803ee99da1e8b442265a88c1f14df259dffd005e4c3c267ea2c5dccab069c",
-    "sha256": "9d716e1442bb3ca19cbc9d8747a3b73a5ecb5b6fc993b02045b9ff21a2809993"
+    "gost12": "ee712006f78cbeaeffae4a058987b2594cb026a40c7e10cbb52ae14028b23c77",
+    "preprocessed_sha256": "0132d1f34b77e7550b6baa4bfaf7e402558bacb4cdd1831d6ef18441af74c3d4",
+    "sha256": "4ae8dbd7840e1f7703da236ba06e31b2b417b567fb03d344108f30b23ca2309c"
   }
 }
